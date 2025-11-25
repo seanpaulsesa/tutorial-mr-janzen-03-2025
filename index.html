@@ -6,34 +6,46 @@
     <title>Kotak Pencarian</title>
 
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
 
     <!-- Google Fonts -->
-     <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
 
 
     <!-- CSS Style -->
 
     <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
+        body {
+            font-family: "Product Sans", Arial, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            background-color: #f5f5f5;
+        }
     </style>
 
 </head>
 <body>
-    <div>
-        <h1>
-            <span>P</span>
-            <span>E</span>
-            <span>N</span>
-            <span>C</span>
-            <span>A</span>
-            <span>R</span>
-            <span>I</span>
+    <div class="search-container">
+        <h1 class="google-style">
+            <span>p</span>
+            <span>e</span>
+            <span>n</span>
+            <span>c</span>
+            <span>a</span>
+            <span>r</span>
+            <span>i</span>
         </h1>
         <input type="text" placeholder="Cari sesuatu...">
 
-        <button>
-            <i class="fas-fa-search"></i>
+        <button class="search-button">
+            <i class="fa-solid fa-magnifying-glass"></i>
         </button>
     </div>
 </body>
